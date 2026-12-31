@@ -3,12 +3,6 @@
 I study large-scale atmospheric and climate dynamics, combining observational
 analysis with numerical modeling.
 
-## East Asian Winter Monsoon
-
-The East Asian Winter Monsoon controls cold-season weather and climate across
-East Asia. My current work looks at the large-scale circulation behind its
-variability.
-
 ## Wintertime surface air temperature variability
 
 Winter surface air temperature over the Northern Hemisphere extratropics varies
