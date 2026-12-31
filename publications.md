@@ -28,8 +28,16 @@
 - **Park, H.-L.**, 2014: Development of a dynamics-based statistical prediction
   model for the Changma onset. M.S. thesis, Pusan National University.
 
+## Other Publications
+
+- Seo, K.-H., J.-H. Son, and **H.-L. Park**, 2016: Method for physically based forecasting of Changma Onset. Domestic Patent.
+
 ## Conference presentations
 
+- **Park, H.-L.**, and C. Yoo, and coauthors, 2026: Evaluation of Large-Scale Atmospheric Circulation and Its Variability in MIRAE-ESM v1.0. American Geophysical Union, USA. (Poster)
+- **Park, H.-L.**, and A. Timmermann, 2023: Mammal Species Richness Response to Climate and Anthropogenic Forcing. ICCP Scientific Advisory Board Meeting, Korea. (Poster)
+- **Park, H.-L.**, and K.-H. Seo, 2022: Wintertime NH Atmospheric Climatology & Variability: Quantification of Physical Factors of SLP Pattern Formation and Mechanisms of Surface Air Temperature Mode. Asia Oceania Geosciences Society, On-line. (Oral)
+- **Park, H.-L.**, and K.-H. Seo, 2022: Revisiting the Impact of Land and Mountain on the Formation of Siberian High and Aleutian Low. Korean Meteorological Society, Korea. (Oral)
 - **Park, H.-L.**, and K.-H. Seo, 2019: The influence of Eurasian snow cover
   and sea ice concentration on wintertime surface air temperature. Korean
   Meteorological Society, Korea. (Poster)
