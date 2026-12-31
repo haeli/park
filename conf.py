@@ -28,6 +28,10 @@ html_theme_options = {
     "show_prev_next": False,
     "footer_start": ["copyright"],
     "footer_end": ["sphinx-version", "theme-version"],
+    "icon_links": [
+        {"name": "Email", "url": "mailto:haelipark@ewha.ac.kr",
+         "icon": "fa-solid fa-envelope"},
+    ],
     # Add profile links here when you have them, e.g. Google Scholar, ORCID, GitHub:
     # "icon_links": [
     #     {"name": "Google Scholar", "url": "https://scholar.google.com/citations?user=XXXX",
