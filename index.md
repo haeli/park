@@ -23,8 +23,8 @@ I received my Ph.D. in Atmospheric Science from Pusan National University in
 - Air–sea interaction
 - Climate change
 
-Read more on the [Research](research.md) page, or see my
-[Publications](publications.md) and [CV](cv.md).
+Read more on the [CV](cv.md) page, or see my
+[Publications](publications.md).
 
 ## Contact
 
@@ -37,7 +37,6 @@ Seoul 03760, South Korea
 ```{toctree}
 :hidden:
 
-research
 publications
 cv
 ```
