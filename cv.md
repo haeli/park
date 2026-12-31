@@ -31,9 +31,9 @@
 : Sponsored by the Korea Meteorological Administration
 
 **Graduate Research Assistant**, Climate and Atmospheric Dynamics Laboratory, Pusan National University, South Korea
-: Studied the role of remote sea surface temperature anomalies in the East
+%: Studied the role of remote sea surface temperature anomalies in the East
   Asian summer monsoon
-: Led a verification of 30-day probabilistic forecasts from the KMA/UM
+%: Led a verification of 30-day probabilistic forecasts from the KMA/UM
   ensemble forecast system
 
 **Undergraduate Research Assistant**, Climate and Atmospheric Dynamics Laboratory, Pusan National University
