@@ -19,7 +19,6 @@ I received my Ph.D. in Atmospheric Science from Pusan National University in
 ## Research interests
 
 - Large-scale atmospheric dynamics
-- Atmospheric and climate dynamics
 - East Asian Winter Monsoon
 - Air–sea interaction
 - Climate change
