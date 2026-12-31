@@ -53,7 +53,7 @@
 ## Skills and certification
 
 - **Programming and tools:** Linux, Fortran, IDL, GrADS, NCL, Python
-- **Models:** GFDL, CFS, LBM, WRF
+- **Models:** GFDL, CFS, LBM
 - **Languages:** Korean (native), English (advanced)
 - **Certification:** Engineer Meteorology, National Technical Qualification
   Certificate (Nov. 2011)
