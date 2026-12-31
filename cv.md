@@ -1,44 +1,45 @@
 # Curriculum Vitae
 
-## Position
-
-**Research Professor**, Ewha Womans University, Seoul, South Korea
-
 ## Education
 
-**Ph.D., Atmospheric Science**, Pusan National University, 2016–2022
+**Ph.D., Atmospheric Science**, Pusan National University
 : Advisor: Prof. Kyong-Hwan Seo, Climate and Atmospheric Dynamics Laboratory
 : Thesis: *Quantification of physical factors of sea level pressure pattern
   formation and mechanisms of surface air temperature modes in the Northern
   Hemisphere: Observational analysis and modeling study*
 
-**M.S., Atmospheric Science**, Pusan National University, 2012–2014
+**M.S., Atmospheric Science**, Pusan National University
 : Advisor: Prof. Kyong-Hwan Seo, Climate and Atmospheric Dynamics Laboratory
 : Thesis: *Development of a dynamics-based statistical prediction model for
   the Changma onset*
 : Graduated with honors
 
-**B.S., Atmospheric Sciences; B.A., Global Studies (second major)**, Pusan National University, 2008–2012
+**B.S., Atmospheric Sciences; B.A., Global Studies (second major)**, Pusan National University
 : Dean's List
 
 ## Research and professional experience
 
-**Intern**, Ocean Observations and Services Section, UNESCO Intergovernmental Oceanographic Commission, Paris, France, Nov. 2014 – Apr. 2015
+**Research Professor**, Ewha Womans University, Seoul, South Korea
+
+**Postodcoral Researcher** Climate Modeling Laboratory, Jeonbuk National University, South Korea
+
+**Postdoctoral Research Fellow** IBS Center for Climate Physics, South Korea
+
+**Postodcoral Researcher** Research Center for Climate Sciences, Pusan National University, South Korea
+
+**Intern**, Ocean Observations and Services Section, UNESCO Intergovernmental Oceanographic Commission, Paris, France
 : Sponsored by the Korea Meteorological Administration
 
-**Trainee**, International Weather Expert Training Program, Korea Meteorological Administration, Seoul, Aug. 2014
+**Trainee**, International Weather Expert Training Program, Korea Meteorological Administration, Seoul, South Korea
 
-**Graduate Research Assistant**, Climate and Atmospheric Dynamics Laboratory, Pusan National University, 2012–2014
+**Graduate Research Assistant**, Climate and Atmospheric Dynamics Laboratory, Pusan National University, South Korea
 : Studied the role of remote sea surface temperature anomalies in the East
   Asian summer monsoon
 : Led a verification of 30-day probabilistic forecasts from the KMA/UM
   ensemble forecast system
 
-**Undergraduate Research Assistant**, Climate and Atmospheric Dynamics Laboratory, Pusan National University, Mar. – Aug. 2012
+**Undergraduate Research Assistant**, Climate and Atmospheric Dynamics Laboratory, Pusan National University
 
-## Teaching
-
-**Teaching Assistant**, Pusan National University, Sep. – Dec. 2012
 
 ## Honors and awards
 
