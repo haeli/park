@@ -9,12 +9,10 @@ Research Professor, Ewha Womans University
 </p>
 
 I am an atmospheric scientist studying large-scale atmospheric and climate
-dynamics. My work focuses on what shapes winter climate variability over the
-Northern Hemisphere and East Asia, including the East Asian Winter Monsoon,
-and on how that understanding can improve seasonal prediction.
+dynamics. 
 
 I received my Ph.D. in Atmospheric Science from Pusan National University in
-2022.
+February of 2022.
 
 ## Research interests
 
