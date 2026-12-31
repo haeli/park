@@ -10,7 +10,6 @@ Research Professor, Ewha Womans University
 
 I am an atmospheric scientist studying large-scale atmospheric and climate
 dynamics. 
-
 I received my Ph.D. in Atmospheric Science from Pusan National University in
 February of 2022.
 
