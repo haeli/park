@@ -21,11 +21,11 @@
 
 **Research Professor**, Ewha Womans University, Seoul, South Korea
 
-**Postodcoral Researcher** Climate Modeling Laboratory, Jeonbuk National University, South Korea
+**Postdoctoral Researcher** Climate Modeling Laboratory, Jeonbuk National University, South Korea
 
 **Postdoctoral Research Fellow** IBS Center for Climate Physics, South Korea
 
-**Postodcoral Researcher** Research Center for Climate Sciences, Pusan National University, South Korea
+**Postdoctoral Researcher** Research Center for Climate Sciences, Pusan National University, South Korea
 
 **Intern**, Ocean Observations and Services Section, UNESCO Intergovernmental Oceanographic Commission, Paris, France
 : Sponsored by the Korea Meteorological Administration
