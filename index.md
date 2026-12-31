@@ -32,8 +32,6 @@ Ewha Womans University\
 52 Ewhayeodae-gil, Seodaemun-gu\
 Seoul 03760, South Korea
 
-☎ +82 (2) 3277-4197
-
 ```{toctree}
 :hidden:
 
