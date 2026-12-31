@@ -35,6 +35,7 @@
 ## Conference presentations
 
 - **Park, H.-L.**, and C. Yoo, and coauthors, 2026: Evaluation of Large-Scale Atmospheric Circulation and Its Variability in MIRAE-ESM v1.0. American Geophysical Union, USA. (Poster)
+- **Park, H.-L.**, K.-H. Seo, and J.-Y. Kim, 2024: Quantification of Physical Factors of Sea Level Pressure Pattern Formation and Mechanisms of Surface Air Temperature Modes in the Northern Hemisphere. The Korean Environmental Sciences Society, Korea. (Oral)
 - **Park, H.-L.**, and A. Timmermann, 2023: Mammal Species Richness Response to Climate and Anthropogenic Forcing. ICCP Scientific Advisory Board Meeting, Korea. (Poster)
 - **Park, H.-L.**, and K.-H. Seo, 2022: Wintertime NH Atmospheric Climatology & Variability: Quantification of Physical Factors of SLP Pattern Formation and Mechanisms of Surface Air Temperature Mode. Asia Oceania Geosciences Society, On-line. (Oral)
 - **Park, H.-L.**, and K.-H. Seo, 2022: Revisiting the Impact of Land and Mountain on the Formation of Siberian High and Aleutian Low. Korean Meteorological Society, Korea. (Oral)
