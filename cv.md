@@ -30,8 +30,6 @@
 **Intern**, Ocean Observations and Services Section, UNESCO Intergovernmental Oceanographic Commission, Paris, France
 : Sponsored by the Korea Meteorological Administration
 
-**Trainee**, International Weather Expert Training Program, Korea Meteorological Administration, Seoul, South Korea
-
 **Graduate Research Assistant**, Climate and Atmospheric Dynamics Laboratory, Pusan National University, South Korea
 : Studied the role of remote sea surface temperature anomalies in the East
   Asian summer monsoon
