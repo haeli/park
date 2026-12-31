@@ -32,6 +32,8 @@ Ewha Womans University\
 52 Ewhayeodae-gil, Seodaemun-gu\
 Seoul 03760, South Korea
 
+✉ [haelipark@ewha.ac.kr](mailto:haelipark@ewha.ac.kr)
+
 ```{toctree}
 :hidden:
 
