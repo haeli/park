@@ -43,6 +43,7 @@
 
 | Year | Award |
 |---|---|
+| 2024.11 | Outstanding Oral Presenter, The Korean Environmental Sciences Society |
 | 2016–2017 | Global Ph.D. Fellowship, National Research Foundation of Korea |
 | 2012 | Teaching Assistant Scholarship, Korean government |
 | 2009–2011 | National Science Scholarship, Korean government |
