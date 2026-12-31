@@ -12,10 +12,10 @@
 : Advisor: Prof. Kyong-Hwan Seo, Climate and Atmospheric Dynamics Laboratory
 : Thesis: *Development of a dynamics-based statistical prediction model for
   the Changma onset*
-: Graduated with honors
+%: Graduated with honors
 
 **B.S., Atmospheric Sciences; B.A., Global Studies (second major)**, Pusan National University
-: Dean's List
+%: Dean's List
 
 ## Research and professional experience
 
@@ -32,9 +32,9 @@
 
 **Graduate Research Assistant**, Climate and Atmospheric Dynamics Laboratory, Pusan National University, South Korea
 %: Studied the role of remote sea surface temperature anomalies in the East
-  Asian summer monsoon
+%  Asian summer monsoon
 %: Led a verification of 30-day probabilistic forecasts from the KMA/UM
-  ensemble forecast system
+%  ensemble forecast system
 
 **Undergraduate Research Assistant**, Climate and Atmospheric Dynamics Laboratory, Pusan National University
 
